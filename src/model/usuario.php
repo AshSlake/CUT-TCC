@@ -16,7 +16,7 @@
         $this->tipo_usuario = $tipo_usuario;
     }
 
-    //Métodos getters e setters
+    // Métodos getters e setters
 
     public function setSenha(string $senha): void {
         // metodo simples para senha
