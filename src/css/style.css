@@ -1,0 +1,85 @@
+/* --- Folha de Estilos para o Projeto NeuroHug --- */
+
+/* Configurações Globais */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* Estrutura Principal */
+header {
+  background-color: #1c5c96;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+main.container {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  padding: 20px;
+  color: #777;
+  font-size: 0.9em;
+}
+
+/* Elementos de Conteúdo */
+h2 {
+  color: #1c5c96;
+  border-bottom: 2px solid #e1e8ed;
+  padding-bottom: 10px;
+  margin-top: 30px;
+}
+
+/* Card de Simulação */
+article.card {
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+article.card h3 {
+  margin-top: 0;
+  color: #333;
+  font-size: 1.2em;
+}
+
+/* Caixa de Saída (Log) */
+div.output-box {
+  font-family: "Consolas", "Courier New", Courier, monospace;
+  font-size: 0.9em;
+  background-color: #282c34; /* Fundo escuro */
+  color: #abb2bf; /* Texto cinza claro */
+  padding: 15px;
+  border-radius: 5px;
+  border-left: 5px solid #61afef; /* Borda azul */
+  line-height: 1.7;
+  white-space: pre-wrap; /* Garante que as quebras de linha sejam mantidas */
+}
+
+/* Ajuste para as linhas dentro da caixa de saída */
+.output-box br {
+  display: block;
+  content: "";
+  margin-bottom: 8px;
+}
